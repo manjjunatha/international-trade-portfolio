@@ -1,0 +1,19 @@
+VOICE-OVER SCRIPT (3:00). No text-to-speech was available in the build environment, so the video is silent with these lines as captions. Record this script over LiIon_Explainer_Video.mp4.
+
+[0:00] India makes very few lithium-ion cells, so a Bengaluru pack-maker buys them abroad, mostly from China. The question: should it buy less from China? Short answer from the model: no bulk shift on cost grounds. Pre-qualify a second source instead.
+
+[0:20] Official TradeStat data: India imported 4.7 billion dollars of lithium-ion accumulators in 2025-26, up 56 percent. China supplied 84% of the value, and 86% in April to September 2026.
+
+[0:40] The duty is not 20 percent. Cells bought to make batteries pay 5% until March 2028. Japanese and Korean-origin goods pay zero under their trade agreements. ASEAN pays 6 percent, which is higher than 5. The EU rate was not found.
+
+[1:00] Landed cost is price, freight, insurance, duty and clearance. Alternatives land between 8 and 46 percent above China, even with Japan and Korea at zero duty. Price gaps are my assumptions, anchored to BloombergNEF.
+
+[1:20] Ranking each origin on cost, safety, duty and scale puts South Korea first and China second. South Korea and Japan are the two alternatives to pre-qualify.
+
+[1:40] Now the maths. At base assumptions, moving 20 percent of volume costs about 3.0 dollars per kilowatt-hour more than the disruption it avoids. Even a certain 60-day China stop does not change that.
+
+[2:00] What would change the call: alternatives landing within about 2% of China, instead of 18%, or an outage costing about 493 dollars per lost kilowatt-hour. The concession ending, alone, is not enough, and the answer held in 8 of 8 price-case runs.
+
+[2:20] What I could not verify: the EU duty rate, the Japan and Korea rates against the Gazette, later amendments to the ASEAN table, and the DGTR portal. Prices by origin, outage odds and losses are assumptions with ranges.
+
+[2:40] Next steps: qualify one non-China origin, confirm the Japan and Korea rates, find the EU rate, and watch the March 2028 sunset. Full sources are in the workbook.

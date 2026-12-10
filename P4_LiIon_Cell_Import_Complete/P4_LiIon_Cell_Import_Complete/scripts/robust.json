@@ -1,0 +1,154 @@
+[
+ {
+  "price_case": "Low",
+  "fta": 1,
+  "alts": "South Korea + Japan",
+  "headline": 0,
+  "recs": {
+   "A|Low": 0,
+   "A|Base": 0,
+   "A|High": 0,
+   "B|Low": 0.4,
+   "B|Base": 0.4,
+   "B|High": 0.4,
+   "C|Low": 0,
+   "C|Base": 0,
+   "C|High": 0
+  },
+  "best_net20": 0.032186502446756,
+  "best_net40": 0.836061448197254
+ },
+ {
+  "price_case": "Low",
+  "fta": 0,
+  "alts": "South Korea + Japan",
+  "headline": 0,
+  "recs": {
+   "A|Low": 0,
+   "A|Base": 0,
+   "A|High": 0,
+   "B|Low": 0,
+   "B|Base": 0,
+   "B|High": 0,
+   "C|Low": 0,
+   "C|Base": 0,
+   "C|High": 0
+  },
+  "best_net20": -0.695174747553243,
+  "best_net40": -0.618661051802744
+ },
+ {
+  "price_case": "Base",
+  "fta": 1,
+  "alts": "South Korea + Japan",
+  "headline": 0,
+  "recs": {
+   "A|Low": 0,
+   "A|Base": 0,
+   "A|High": 0,
+   "B|Low": 0,
+   "B|Base": 0,
+   "B|High": 0,
+   "C|Low": 0,
+   "C|Base": 0,
+   "C|High": 0
+  },
+  "best_net20": -1.41389683088658,
+  "best_net40": -2.05610521846941
+ },
+ {
+  "price_case": "Base",
+  "fta": 0,
+  "alts": "South Korea + Japan",
+  "headline": 0,
+  "recs": {
+   "A|Low": 0,
+   "A|Base": 0,
+   "A|High": 0,
+   "B|Low": 0,
+   "B|Base": 0,
+   "B|High": 0,
+   "C|Low": 0,
+   "C|Base": 0,
+   "C|High": 0
+  },
+  "best_net20": -2.22079266421991,
+  "best_net40": -3.66989688513608
+ },
+ {
+  "price_case": "High",
+  "fta": 1,
+  "alts": "South Korea + Japan",
+  "headline": 0,
+  "recs": {
+   "A|Low": 0,
+   "A|Base": 0,
+   "A|High": 0,
+   "B|Low": 0,
+   "B|Base": 0,
+   "B|High": 0,
+   "C|Low": 0,
+   "C|Base": 0,
+   "C|High": 0
+  },
+  "best_net20": -3.14919683088658,
+  "best_net40": -5.52670521846941
+ },
+ {
+  "price_case": "High",
+  "fta": 0,
+  "alts": "South Korea + Japan",
+  "headline": 0,
+  "recs": {
+   "A|Low": 0,
+   "A|Base": 0,
+   "A|High": 0,
+   "B|Low": 0,
+   "B|Base": 0,
+   "B|High": 0,
+   "C|Low": 0,
+   "C|Base": 0,
+   "C|High": 0
+  },
+  "best_net20": -4.05153416421991,
+  "best_net40": -7.33137988513607
+ },
+ {
+  "price_case": "Observed",
+  "fta": 1,
+  "alts": "South Korea + Indonesia",
+  "headline": 0,
+  "recs": {
+   "A|Low": 0,
+   "A|Base": 0,
+   "A|High": 0,
+   "B|Low": 0,
+   "B|Base": 0,
+   "B|High": 0,
+   "C|Low": 0,
+   "C|Base": 0,
+   "C|High": 0
+  },
+  "best_net20": -3.87712838727996,
+  "best_net40": -6.98601343800423
+ },
+ {
+  "price_case": "Observed",
+  "fta": 0,
+  "alts": "South Korea + Indonesia",
+  "headline": 0,
+  "recs": {
+   "A|Low": 0,
+   "A|Base": 0,
+   "A|High": 0,
+   "B|Low": 0,
+   "B|Base": 0,
+   "B|High": 0,
+   "C|Low": 0,
+   "C|Base": 0,
+   "C|High": 0
+  },
+  "best_net20": -4.40446948556144,
+  "best_net40": -8.04069563456719
+ }
+]

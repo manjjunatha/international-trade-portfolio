@@ -1,0 +1,3 @@
+PRETTY={'CHINA P RP':'China','HONG KONG':'Hong Kong','KOREA RP':'South Korea','JAPAN':'Japan','INDONESIA':'Indonesia','VIETNAM SOC REP':'Vietnam','SINGAPORE':'Singapore','GERMANY':'Germany','TAIWAN':'Taiwan','MALAYSIA':'Malaysia','U S A':'USA','THAILAND':'Thailand','NETHERLAND':'Netherlands','BELGIUM':'Belgium','HUNGARY':'Hungary','NORWAY':'Norway','SWEDEN':'Sweden','ITALY':'Italy'}
+EU27={'AUSTRIA','BELGIUM','BULGARIA','CZECH REPUBLIC','DENMARK','ESTONIA','FINLAND','FRANCE','GERMANY','GREECE','HUNGARY','IRELAND','ITALY','LATVIA','LITHUANIA','LUXEMBOURG','MALTA','NETHERLAND','POLAND','PORTUGAL','ROMANIA','SLOVAK REP','SLOVENIA','SPAIN','SWEDEN'}
+def pretty(c): return PRETTY.get(c,c.title())

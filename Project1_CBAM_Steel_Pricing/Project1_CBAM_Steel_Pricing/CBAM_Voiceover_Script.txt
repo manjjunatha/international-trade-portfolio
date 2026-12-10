@@ -1,0 +1,50 @@
+[HOOK]
+From 2026, every tonne of Indian steel entering Europe carries a carbon bill.
+On the EU's default values it is about €262 a tonne this year.
+On verified data, about €84.
+The difference is one number in a spreadsheet.
+
+[WHAT]
+CBAM is the EU's carbon border charge.
+I modelled hot-rolled steel, customs code 7208, exported from India.
+The importer buys certificates for the emissions in each tonne, minus a shrinking free allowance for European producers.
+My two questions: what discount should a German buyer get in 2027, and is verifying emissions worth paying for?
+
+[WHY]
+The definitive phase began on 1 January 2026.
+Certificates for 2026 imports go on sale in February 2027 and are surrendered by 30 September.
+Without verified data, the EU uses India's default of 4.28 tonnes of CO2 per tonne of steel,
+plus a mark-up of 10% now, 20% in 2027 and 30% from 2028.
+Indian mills report between 2.18 and 3.2.
+
+[HOW]
+I took the legal parameters from the EU regulations and the Commission's certificate prices.
+Certificates equal embedded emissions minus a free-allocation deduction, times the price.
+In 2027, default values cost about €326 a tonne.
+Verified data costs about €95.
+
+[HOW]
+Against a €665 coil price, that is 49% on default values and 14% on verified data.
+So the headline that exporters must cut prices 15 to 22% matches exporters who verify, not those stuck on defaults.
+
+[HOW]
+A 50/50 split on verified data means a 7% discount, about €48 a tonne.
+The same split on default values would mean about 25%.
+I recommend a price-linked cost-sharing clause, with a cap per tonne.
+And a review if the carbon price moves more than 25%.
+
+[HOW]
+Verification saves €231 a tonne in 2027.
+Against an assumed €25,000 annual fee, it pays back above about 108 tonnes a year.
+
+[WHERE]
+Where does the data come from?
+The default value, benchmark and correction factor come straight from EU regulations.
+Prices come from the European Commission, and trade volumes from Eurostat.
+Italy, Belgium, Spain and Denmark take almost all of India's hot-rolled steel.
+Germany takes almost none, so the German buyer is a scenario.
+
+[RECOMMENDATION]
+The caveats: the emissions figure is a proxy, later carbon prices are scenarios, and the verifier fee is an estimate.
+My recommendation: verify, and offer about 7% through a price-linked cost-sharing clause.
+Thank you.

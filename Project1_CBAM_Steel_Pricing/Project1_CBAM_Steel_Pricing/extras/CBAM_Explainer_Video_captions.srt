@@ -1,0 +1,132 @@
+1
+00:00:00,000 --> 00:00:05,568
+From 2026, every tonne of Indian steel entering Europe carries a carbon bill.
+
+2
+00:00:05,868 --> 00:00:11,009
+On the EU's default values it is about €262 a tonne this year.
+
+3
+00:00:11,309 --> 00:00:13,571
+On verified data, about €84.
+
+4
+00:00:13,871 --> 00:00:16,068
+The difference is one number in a spreadsheet.
+
+5
+00:00:16,768 --> 00:00:19,477
+CBAM is the EU's carbon border charge.
+
+6
+00:00:19,777 --> 00:00:25,281
+I modelled hot-rolled steel, customs code 7208, exported from India.
+
+7
+00:00:25,581 --> 00:00:32,536
+The importer buys certificates for the emissions in each tonne, minus a shrinking free allowance for European producers.
+
+8
+00:00:32,836 --> 00:00:40,409
+My two questions: what discount should a German buyer get in 2027, and is verifying emissions worth paying for?
+
+9
+00:00:41,109 --> 00:00:45,312
+The definitive phase began on 1 January 2026.
+
+10
+00:00:45,612 --> 00:00:53,505
+Certificates for 2026 imports go on sale in February 2027 and are surrendered by 30 September.
+
+11
+00:00:53,805 --> 00:01:00,909
+Without verified data, the EU uses India's default of 4.28 tonnes of CO2 per tonne of steel,
+
+12
+00:01:01,209 --> 00:01:07,823
+plus a mark-up of 10% now, 20% in 2027 and 30% from 2028.
+
+13
+00:01:08,123 --> 00:01:11,877
+Indian mills report between 2.18 and 3.2.
+
+14
+00:01:12,577 --> 00:01:17,889
+I took the legal parameters from the EU regulations and the Commission's certificate prices.
+
+15
+00:01:18,189 --> 00:01:23,885
+Certificates equal embedded emissions minus a free-allocation deduction, times the price.
+
+16
+00:01:24,185 --> 00:01:29,305
+In 2027, default values cost about €326 a tonne.
+
+17
+00:01:29,605 --> 00:01:32,016
+Verified data costs about €95.
+
+18
+00:01:32,716 --> 00:01:41,271
+Against a €665 coil price, that is 49% on default values and 14% on verified data.
+
+19
+00:01:41,571 --> 00:01:49,464
+So the headline that exporters must cut prices 15 to 22% matches exporters who verify, not those stuck on defaults.
+
+20
+00:01:50,164 --> 00:01:56,607
+A 50/50 split on verified data means a 7% discount, about €48 a tonne.
+
+21
+00:01:56,907 --> 00:02:00,875
+The same split on default values would mean about 25%.
+
+22
+00:02:01,175 --> 00:02:04,780
+I recommend a price-linked cost-sharing clause, with a cap per tonne.
+
+23
+00:02:05,080 --> 00:02:08,835
+And a review if the carbon price moves more than 25%.
+
+24
+00:02:09,535 --> 00:02:14,505
+Verification saves €231 a tonne in 2027.
+
+25
+00:02:14,805 --> 00:02:21,312
+Against an assumed €25,000 annual fee, it pays back above about 108 tonnes a year.
+
+26
+00:02:22,012 --> 00:02:23,484
+Where does the data come from?
+
+27
+00:02:23,784 --> 00:02:28,883
+The default value, benchmark and correction factor come straight from EU regulations.
+
+28
+00:02:29,183 --> 00:02:33,535
+Prices come from the European Commission, and trade volumes from Eurostat.
+
+29
+00:02:33,835 --> 00:02:38,571
+Italy, Belgium, Spain and Denmark take almost all of India's hot-rolled steel.
+
+30
+00:02:38,871 --> 00:02:42,583
+Germany takes almost none, so the German buyer is a scenario.
+
+31
+00:02:43,283 --> 00:02:50,920
+The caveats: the emissions figure is a proxy, later carbon prices are scenarios, and the verifier fee is an estimate.
+
+32
+00:02:51,220 --> 00:02:57,236
+My recommendation: verify, and offer about 7% through a price-linked cost-sharing clause.
+
+33
+00:02:57,536 --> 00:02:58,325
+Thank you.
+

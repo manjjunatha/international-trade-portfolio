@@ -1,0 +1,35 @@
+[  0s-  8s] Slide 1
+EUDR-Ready or Lose Europe? A market and product-mix model for Karnataka coffee exporters.
+
+[  8s- 30s] Slide 2
+The answer in one line: sell more to USA, Russia and Germany, stay compliant with the EU deforestation rule, and keep shipping green beans, with 0 percent shifted to instant for now.
+
+[ 30s- 50s] Slide 3
+Three things changed in 2026. On 4 May the EU kept the deforestation rule. In September instant coffee was added, but only from December 2027. In July the US exempted coffee from its 10 percent tariff on India, and the India-EU trade deal is due to be signed on 16 December.
+
+[ 50s- 64s] Slide 4
+I tested six markets and two products with official data from Eurostat, UN Comtrade, TradeStat, the EU tariff service and the US tariff schedule, then scored size, price, access and India's foothold.
+
+[ 64s- 78s] Slide 5
+India sold less green coffee to all three EU markets in 2025: Italy 52,440 tonnes, Germany 25,172 and Belgium 6,951.
+
+[ 78s- 92s] Slide 6
+But Indian beans sell for more than Vietnamese ones: 4.0% more in Italy in 2025, and 10.4% more in the first nine months of 2026.
+
+[ 92s-106s] Slide 7
+This table puts imports, India's share and the score side by side. Russia's figure is a floor, because Russia does not report to Comtrade.
+
+[106s-122s] Slide 8
+The ranking: USA first with full data, then Russia and Germany, both provisional because one input was not found. Italy is fifth.
+
+[122s-136s] Slide 9
+On duties, India pays 2.6 percent on roasted and 3.1 percent on instant coffee in the EU, while Vietnam pays nothing. The trade deal should remove that gap. In the US, coffee is duty free.
+
+[136s-154s] Slide 10
+The EU deforestation rule costs about 67 euros a tonne at base, between 32 and 147. The break-even premium is 135 euros. India already earns about 6.1%, so go at base, but no-go if costs reach the high case.
+
+[154s-170s] Slide 11
+Instant coffee earns 1.65 euros less per kilo of beans than green at EU prices. It would pay only above 15.11 euros a kilo, so shift nothing for now.
+
+[170s-180s] Slide 12
+What would change my mind: a higher EU cost, a US tariff on coffee, or Russian and Japanese duties. These limits are listed in the report.

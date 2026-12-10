@@ -1,0 +1,1 @@
+Built a 2026–2034 CBAM cost calculator for Indian hot-rolled steel (CN 7208) from EU implementing regulations and Commission certificate prices; showed verified emissions cut CBAM cost from €326/t to €95/t in 2027 (€262 to €84 in 2026) and recommended a 7% cost-sharing discount for 2027 German contracts, with verification paying back above about 108 tonnes a year.
